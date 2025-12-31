@@ -29,6 +29,8 @@ It also checks **publicly visible WordPress plugins** and warns if any plugin ap
 - Docker installed on your computer  
   (Docker Desktop works on Windows, macOS, and Linux)
 
+  https://docs.docker.com/engine/install/
+
 Nothing else is required.
 
 ---
