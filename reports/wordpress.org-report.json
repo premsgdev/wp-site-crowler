@@ -1,0 +1,1046 @@
+{
+    "site": "https:\/\/wordpress.org",
+    "crawled_at": "2025-12-31T09:57:34+00:00",
+    "wordpress": {
+        "is_wordpress": true,
+        "version": null,
+        "is_outdated": null
+    },
+    "site_status": {
+        "status": 200,
+        "error": false,
+        "error_message": null,
+        "diagnostics": []
+    },
+    "links": [
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/Inter\/Inter-latin.woff2",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/EB-Garamond\/EBGaramond-latin.woff2",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "http:\/\/wordpress.org\/news\/feed\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/\/stats.wp.com",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/\/www.googletagmanager.com",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/\/v0.wordpress.com",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/\/i0.wp.com",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/plugins\/gutenberg\/build\/styles\/block-library\/navigation\/style.css?ver=22.0.0",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/plugins\/gutenberg\/build\/styles\/block-library\/cover\/style.css?ver=22.0.0",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/style.css?ver=1760573476",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/themes\/wporg-parent-2021\/build\/block-styles.css?ver=1748271785",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/themes\/wporg-parent-2021\/build\/style.css?ver=1748271785",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-includes\/css\/dashicons.min.css?ver=7.0-alpha-61390",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/themes\/wporg-main-2022\/build\/style\/style-index.css?ver=1764709054",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/themes\/wporg-parent-2021\/build\/print.css?ver=1748271785",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/mu-plugins\/pub-sync\/blocks\/global-header-footer\/build\/style.css?ver=1761269241",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/wp-content\/plugins\/gutenberg\/build\/modules\/interactivity\/index.min.js?ver=1762354539619",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/hosting\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/themes\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/plugins\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/patterns\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/blocks\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/documentation\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/support\/forums\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/education\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/photos\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/five-for-the-future\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/about\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/enterprise\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/gutenberg\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/download\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/download\/releases\/6.9\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/playground\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2025\/12\/2026-global-partner-program\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/community\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2025\/12\/sotw-2025\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2025\/12\/gene\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/general\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/about\/privacy\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/Inter\/Inter-latin.woff2",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/feed\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/comments\/feed\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-json\/oembed\/1.0\/embed?url=https%3A%2F%2Fwordpress.org%2Fnews%2F",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-json\/oembed\/1.0\/embed?url=https%3A%2F%2Fwordpress.org%2Fnews%2F&",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/plugins\/gutenberg\/build\/styles\/block-library\/navigation\/style.css?ver=22.0.0",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/mu-plugins\/pub-sync\/blocks\/local-navigation-bar\/build\/style.css?ver=569ab5664387d06c16a234c9771d3d57fb15720a",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/plugins\/jetpack\/_inc\/build\/subscriptions\/subscriptions.min.css?ver=15.3.1",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/style.css?ver=1760573147",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/themes\/wporg-news-2021\/style.css?ver=1748340064",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/mu-plugins\/pub-sync\/blocks\/global-header-footer\/build\/style.css?ver=1761269052",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-json\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-json\/wp\/v2\/pages\/15740",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/xmlrpc.php?rsd",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/feed\/podcast",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/wp-content\/plugins\/gutenberg\/build\/modules\/interactivity\/index.min.js?ver=1762354539619",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/all-posts\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/awards\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/design\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/development\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/documentation\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/events\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/features\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/interviews\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/meta\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/month-in-wordpress\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/performance\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/podcast\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/releases\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/security\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/store\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/testing\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/updates\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/category\/wordcamp\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2025\/11\/wordpress-6-9-release-candidate-3\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2025\/11\/wordpress-6-9-release-candidate-2\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2024\/02\/people-of-wordpress-sunita-rai\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2023\/12\/people-of-wordpress-artemy-kaydash\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2023\/07\/people-of-wordpress-ihtisham-zahoor\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2023\/06\/people-of-wordpress-allison-dye\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/news\/2023\/05\/people-of-wordpress-stefano-cassone\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/Inter\/Inter-latin.woff2",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/EB-Garamond\/EBGaramond-latin.woff2",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/\/c0.wp.com",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/feed\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/comments\/feed\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/oembed\/1.0\/embed?url=https%3A%2F%2Fwordpress.org%2Fshowcase%2F",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/oembed\/1.0\/embed?url=https%3A%2F%2Fwordpress.org%2Fshowcase%2F&",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/plugins\/gutenberg\/build\/styles\/block-library\/navigation\/style.css?ver=22.0.0",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/mu-plugins\/pub-sync\/blocks\/local-navigation-bar\/build\/style.css?ver=569ab5664387d06c16a234c9771d3d57fb15720a",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/plugins\/gutenberg\/build\/styles\/block-library\/cover\/style.css?ver=22.0.0",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/mu-plugins\/pub-sync\/blocks\/query-filter\/build\/style-index.css?ver=7b3c34304c1477687b37d98d0f3dda07e10dcbfc",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/mu-plugins\/pub-sync\/global-fonts\/style.css?ver=1760573179",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/themes\/wporg-parent-2021\/build\/block-styles.css?ver=1748264991",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/themes\/wporg-parent-2021\/build\/style.css?ver=1748264991",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/themes\/wporg-showcase-2022\/build\/style\/style-index.css?ver=1748264992",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/themes\/wporg-parent-2021\/build\/print.css?ver=1748264991",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/mu-plugins\/pub-sync\/blocks\/global-header-footer\/build\/style.css?ver=1761269071",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/wp\/v2\/pages\/1708",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/xmlrpc.php?rsd",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-content\/plugins\/gutenberg\/build\/modules\/interactivity\/index.min.js?ver=1762354539619",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/submit-a-wordpress-site\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/archives\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/5yn3rgy\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/category\/creative\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/the-atavist-magazine\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/category\/publication\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/nasa\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/category\/community\/",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/the-line-hotels\/",
+            "status": 200,
+            "error": false,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/category\/business\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/women-in-soccer\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/arredodalpozzo\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/category\/store\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/pichi-avo\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/noma\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/landia\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/noguchi-museum\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/caeserstone\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/ubisoft-quebec\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/ray-charles-video-museum\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/art-gallery-of-ballarat\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/steffie-de-leeuw\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/design-museum-danmark\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/te-tuhi\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/rolling-stone\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/fabbrica\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/category\/community\/feed\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/wp\/v2\/categories\/344",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/category\/community\/page\/2\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/harvard-university\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/cultural-commons\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/ted-blog\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/age-of-union\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/museo-nacional-thyssen-bornemisza\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/madison-square-park-conservancy\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/helpcode\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/california-dmv\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/childrens-radio-foundation\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/ladybird-education\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/daybreaker\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/the-white-house\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/the-city-university-of-new-york\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/the-jane-goodall-institute\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/thisisfinland\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/georgia-state-university\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/oembed\/1.0\/embed?url=https%3A%2F%2Fwordpress.org%2Fshowcase%2Fthe-line-hotels%2F",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/oembed\/1.0\/embed?url=https%3A%2F%2Fwordpress.org%2Fshowcase%2Fthe-line-hotels%2F&",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/wp-json\/wp\/v2\/posts\/9247",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/flavor\/wordpress\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tag\/arts\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tag\/bars\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tag\/design\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tag\/hospitality\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tag\/hotels\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tag\/lifestyle\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tag\/restaurants\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/browse\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/tonal\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/james-bond-007\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/relais-de-chambord\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/schulhaus-tirol\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        },
+        {
+            "url": "https:\/\/wordpress.org\/showcase\/kobu\/",
+            "status": 429,
+            "error": true,
+            "error_message": null
+        }
+    ],
+    "plugins": {
+        "detected": [
+            {
+                "name": "gutenberg",
+                "version": "22.0.0",
+                "is_outdated": null,
+                "baseline": null,
+                "evidence": "\/wp-content\/plugins\/gutenberg\/"
+            },
+            {
+                "name": "*\",\"",
+                "version": null,
+                "is_outdated": null,
+                "baseline": null,
+                "evidence": "\/wp-content\/plugins\/*\",\"\/"
+            }
+        ],
+        "warnings": [
+            "Plugin '*\",\"' detected without version info"
+        ]
+    }
+}

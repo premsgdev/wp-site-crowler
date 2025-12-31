@@ -1,0 +1,9 @@
+{
+  "urls": [
+    "https://wordpress.org",
+    "https://example.com",
+    "https://pilatesology.com/",
+    "https://this-site-does-not-exist-12345.com",
+    "https://httpstat.us/500"
+  ]
+}
